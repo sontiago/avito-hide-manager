@@ -1,0 +1,192 @@
+# ==================== OS ====================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ==================== IDEs ====================
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea_modules/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+
+# ==================== Node.js ====================
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# npm
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ==================== Extension Development ====================
+
+# Chrome Extension temp files
+*.crx
+*.pem
+*.zip
+
+# Build artifacts
+web-ext-artifacts/
+dist/
+build/
+
+# Extension keys (NEVER commit these!)
+key.pem
+*.pem
+
+# Extension packages
+*.xpi
+*.crx
+*.nex
+
+# ==================== Temporary Files ====================
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage/
+*.lcov
+.nyc_output/
+
+# Temp folders
+tmp/
+temp/
+.tmp/
+
+# ==================== Project Specific ====================
+
+# Backup files
+*.backup
+*.bak
+*.old
+*~
+
+# Test files (if you add tests)
+test-results/
+playwright-report/
+
+# Screenshots (optional - uncomment if you don't want to commit)
+# docs/screenshots/*.png
+# docs/screenshots/*.jpg
+
+# Local config (if you have sensitive data)
+config.local.js
+secrets.json
+
+# Release builds
+releases/
+*.zip
+
+# Documentation builds (if using generators)
+docs/.vuepress/dist/
+docs/_book/
+
+# ==================== Environment ====================
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# ==================== Misc ====================
+
+# Cache
+.cache/
+.parcel-cache/
+
+# Debug
+debug/
+*.debug
+
+# Archives
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# ==================== Keep These ====================
+
+# DO commit these files
+!manifest.json
+!content.js
+!popup.html
+!popup.js
+!README.md
+!LICENSE
+!CHANGELOG.md
+!.gitignore
+
+# DO commit documentation
+!docs/
+!docs/**/*.md
+!docs/screenshots/
+
+# DO commit icons (if you add them)
+!icons/
+!icons/*.png

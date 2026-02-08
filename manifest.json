@@ -1,0 +1,36 @@
+{
+    "manifest_version": 3,
+    "name": "Avito Hide Manager",
+    "version": "1.0.0",
+    "description": "Умное скрытие объявлений на Avito. Фильтры по словам и RegExp, статистика, синхронизация между устройствами.",
+    "permissions": [
+        "storage"
+    ],
+    "host_permissions": [
+        "https://www.avito.ru/*"
+    ],
+    "icons": {
+        "16": "icons/icon-16.png",
+        "48": "icons/icon-48.png",
+        "128": "icons/icon-128.png"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://www.avito.ru/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_idle"
+        }
+    ],
+    "action": {
+        "default_popup": "popup.html"
+    },
+    "content_security_policy": {
+        "extension_pages": "script-src 'self'; object-src 'self'"
+    },
+    "author": "Sergey Furmanov (Sontiago)",
+    "homepage_url": "https://github.com/sontiago/avito-hide-manager"
+}
